@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-compatible" content="ie=edge">
+    <title>Responsive Javascript Theme Switcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <h2 class="logo">logo</h2>
+            <input type="checkbox" class="toggler">
+        </nav>
+
+        <div class="main">
+            <h2>
+                Create A Theme Switcher Using <br>
+                <span>HTML , CSS & Javascript</span>
+            </h2>
+            <p>Changes <span>Themes</span> Using Javascript</p>
+            <button class="btn">More Themes</button>
+        </div>
+    </div>
+
+    <script>
+        const toggler = document.querySelector('.toggler');
+        const body = document.body;
+
+        toggler.addEventListener('change', () => {
+            toggler.classList.toggle('toggler-active');
+            body.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
